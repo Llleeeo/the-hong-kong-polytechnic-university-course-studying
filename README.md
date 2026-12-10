@@ -6,4 +6,4 @@ Personal course index for The Hong Kong Polytechnic University, organized by yea
 
 | 学期 · Semester | 课程 · Courses |
 | --- | --- |
-| [Year 4 Sem 1 · 大四上学期](year-4-sem-1/) | [DSAI 4202](https://github.com/Llleeeo/dsai-4202) · [COMP 4431](https://github.com/Llleeeo/comp4431) |
+| [Year 4 Sem 1 · 大四上学期](year-4-sem-1/) | [DSAI 4202](https://github.com/Llleeeo/dsai-4202) · [COMP 4431](https://github.com/Llleeeo/comp4431), COMP 3211 |
